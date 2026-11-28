@@ -141,7 +141,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const copyEmailText = document.getElementById('copy-email-text');
 
   copyEmailBtn?.addEventListener('click', async () => {
-    const emailToCopy = copyEmailBtn.getAttribute('data-email') || 'muchamadnur.fazri@example.com';
+    const emailToCopy = copyEmailBtn.getAttribute('data-email') || 'muchamadnurf@gmail.com';
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         await navigator.clipboard.writeText(emailToCopy);
@@ -266,7 +266,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    const recipient = 'muchamadnur.fazri@example.com';
+    const recipient = 'muchamadnurf@gmail.com';
     const emailSubject = encodeURIComponent(`[${subject}] Pesan dari ${name} via Website Portofolio`);
     const emailBody = encodeURIComponent(
       `Halo Muchamad Nur Fazri,\n\nNama saya: ${name}\nTopik: ${subject}\n\nPesan:\n${message}\n\n---\nDikirim melalui formulir landing page https://muchamadnurf-tech.github.io/`

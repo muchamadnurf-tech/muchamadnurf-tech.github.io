@@ -77,7 +77,7 @@ Jika di kemudian hari ingin mengganti atau memperbarui foto:
 ### Mengganti Alamat Email:
 1. Buka `index.html`.
 2. Cari bagian `<!-- G. CONTACT -->`.
-3. Ganti placeholder `muchamadnur.fazri@example.com` pada:
+3. Ganti placeholder `muchamadnurf@gmail.com` pada:
    - Tombol kirim email:
      ```html
      href="mailto:alamat.email.anda@gmail.com?subject=Halo..."
